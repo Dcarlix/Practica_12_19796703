@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|c:\\users\\mineducyt\\desktop\\tercerosoft\\arci_2025\\pract12\\demointroasync\\demointroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|solutionrelative:demointroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|c:\\users\\mineducyt\\desktop\\tercerosoft\\arci_2025\\pract12\\demointroasync\\demointroasync\\imagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|solutionrelative:demointroasync\\imagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|c:\\users\\mineducyt\\desktop\\tercerosoft\\arci_2025\\pract12\\demointroasync\\demointroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{58A4E870-5EEE-4D28-88C1-B8E93EF8F241}|DemoIntroAsync\\DemoIntroAsync.csproj|solutionrelative:demointroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Imagen.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Imagen.cs",
+              "RelativeDocumentMoniker": "DemoIntroAsync\\Imagen.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Imagen.cs",
+              "RelativeToolTip": "DemoIntroAsync\\Imagen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:37:09.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Form1.cs",
+              "RelativeDocumentMoniker": "DemoIntroAsync\\Form1.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Form1.cs",
+              "RelativeToolTip": "DemoIntroAsync\\Form1.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAqwEEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:23:26.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Form1.cs",
+              "RelativeDocumentMoniker": "DemoIntroAsync\\Form1.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\TerceroSoft\\Arci_2025\\Pract12\\DemoIntroAsync\\DemoIntroAsync\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "DemoIntroAsync\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T03:18:20.632Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
